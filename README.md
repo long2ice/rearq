@@ -1,7 +1,7 @@
 # ReArq
 
 [![image](https://img.shields.io/pypi/v/rearq.svg?style=flat)](https://pypi.python.org/pypi/rearq)
-[![image](https://img.shields.io/github/license/long2ice/rearq)](https://github.com/long2ice/rearq)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/long2ice/rearq/blob/dev/LICENSE)
 [![image](https://github.com/long2ice/rearq/workflows/pypi/badge.svg)](https://github.com/long2ice/rearq/actions?query=workflow:pypi)
 [![image](https://github.com/long2ice/rearq/workflows/ci/badge.svg)](https://github.com/long2ice/rearq/actions?query=workflow:ci)
 
@@ -205,4 +205,4 @@ async def startup():
 
 ## License
 
-This project is licensed under the [Apache-2.0](./LICENSE) License.
+This project is licensed under the [MITNC-1.0](./LICENSE) License.
